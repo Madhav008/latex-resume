@@ -46,16 +46,16 @@ experience:
       - Backend Engineer
       - Go Developer
     bullets:
-      - Designed and implemented **Enforced Provisioners** in **Packer**, improving build
-        validation and infrastructure image consistency.
+      - Implemented **Enforced Provisioners** in **Packer**, improving build validation
+        and image consistency.
       - Developed **Native SBOM generation** support, enabling automated software inventory
         reporting and strengthening software supply chain security.
-      - Maintained and enhanced **packer-plugin-amazon**, resolving issues, reviewing
-        contributions, and ensuring compatibility with evolving AWS services and APIs.
-      - Optimized memory-intensive build workflows through profiling and performance
-        analysis, improving resource utilization and build efficiency.
-      - Enhanced provisioning, artifact generation, and validation workflows to improve
-        build reliability and platform stability.
+      - Maintained **packer-plugin-amazon**, ensuring compatibility with evolving AWS
+        services and APIs.
+      - Optimized memory-intensive build workflows via profiling, improving resource
+        utilization.
+      - Enhanced provisioning, artifact generation, and validation workflows for better
+        build reliability.
       - Modernized **Vagrant** by migrating legacy Ruby on Rails components, resolving
         dependency compatibility issues, and reducing technical debt.
     company: HashiCorp
@@ -103,7 +103,7 @@ experience:
       - Backend Engineer
       - Node.js Developer
     bullets:
-      - Developed a **subscription management tool** for **3,000+ channels**, with Node.js
+      - Developed a **subscription management tool** for **3,000+ channels**, with **Node.js**
         APIs for integration and real-time processing, and configuration tools reducing
         setup time by **25%**.
       - Decomposed a **monolithic architecture** by introducing two **microservices** to
@@ -209,19 +209,10 @@ skills:
       - Go
       - JavaScript
       - TypeScript
-    name: Languages
-  - keywords:
       - Node.js
       - NestJS
       - React
-    name: Frameworks
-  - keywords:
-      - Microservices
-      - System Design
-      - Concurrency
-      - Asynchronous Processing
-      - DRM
-    name: Architecture & Concepts
+    name: Languages & Frameworks
   - keywords:
       - Kafka
       - ActiveMQ
@@ -236,9 +227,6 @@ skills:
       - Docker
       - Packer
       - Vagrant
-      - AWS
       - AWS S3
       - SBOM
-      - Memory Profiling
-      - Open Source
     name: Infrastructure & DevOps

@@ -3,77 +3,110 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://github.com/adityaongit",
-      "name": "Aditya Jindal",
-      "jobTitle": "Software Engineer",
-      "email": "work.adityajindal@gmail.com",
-      "url": "https://adysfolio.vercel.app/",
+      "@id": "https://github.com/madhav008",
+      "name": "Hari Om",
+      "jobTitle": "Senior Software Developer",
+      "email": "madhavj211@gmail.com",
+      "url": "https://github.com/madhav008",
       "sameAs": [
-        "https://adysfolio.vercel.app/",
-        "https://www.linkedin.com/in/adityaonin",
-        "https://github.com/adityaongit",
-        "https://leetcode.com/adysleetcode"
+        "https://github.com/madhav008",
+        "https://linkedin.com/in/madhav008",
+        "https://leetcode.com/madhavj211"
       ],
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
+        "addressLocality": "Bangalore",
+        "addressRegion": "Karnataka",
         "addressCountry": "IN"
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
-        "name": "Chandigarh University"
+        "name": "Chitkara University"
       },
       "knowsAbout": [
-        "TypeScript",
         "Go",
         "JavaScript",
-        "Python",
-        "Java",
-        "Next.js",
+        "TypeScript",
         "Node.js",
-        "React.js",
-        "Express.js",
-        "Flask",
-        "Celery",
-        "Typesense",
-        "MySQL",
-        "PostgreSQL",
-        "Prisma",
-        "Metabase",
-        "AdminJS",
+        "NestJS",
+        "React",
+        "Kafka",
+        "ActiveMQ",
+        "Redis",
+        "MongoDB",
+        "FFmpeg",
+        "AWS Elemental",
+        "HLS",
+        "DASH",
         "Docker",
-        "Kubernetes",
-        "Terraform",
-        "GCP",
-        "AWS",
-        "SigNoz",
-        "PagerDuty",
-        "LLMs",
-        "RAG"
+        "Packer",
+        "Vagrant",
+        "AWS S3",
+        "SBOM",
+        "Microservices",
+        "System Design"
       ],
       "hasOccupation": [
         {
           "@type": "Occupation",
-          "name": "Software Engineer",
+          "name": "Senior Software Developer",
           "alternateName": [
-            "SWE",
+            "Senior SWE",
             "Backend Engineer",
-            "Full Stack Engineer"
+            "Go Developer"
           ],
           "occupationLocation": {
             "@type": "City",
-            "name": "Mumbai"
+            "name": "Bangalore"
           },
           "hiringOrganization": {
             "@type": "Organization",
-            "name": "Edra Labs -- BrowserStack"
+            "name": "HashiCorp",
+            "url": "https://www.hashicorp.com/"
           },
-          "startDate": "2024-08"
+          "startDate": "2025-12"
         },
         {
           "@type": "Occupation",
-          "name": "Software Engineering Intern",
+          "name": "Software Developer",
+          "alternateName": [
+            "SWE",
+            "Backend Engineer",
+            "Go Developer"
+          ],
+          "occupationLocation": {
+            "@type": "City",
+            "name": "Pune"
+          },
+          "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Xperi Inc."
+          },
+          "startDate": "2024-02",
+          "endDate": "2025-12"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Associate Software Developer",
+          "alternateName": [
+            "Associate SWE",
+            "Backend Engineer",
+            "Node.js Developer"
+          ],
+          "occupationLocation": {
+            "@type": "City",
+            "name": "Pune"
+          },
+          "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Xperi Inc."
+          },
+          "startDate": "2023-01",
+          "endDate": "2024-01"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Developer Intern",
           "alternateName": [
             "SWE Intern",
             "Engineering Intern",
@@ -81,80 +114,36 @@
           ],
           "occupationLocation": {
             "@type": "City",
-            "name": "Bengaluru"
+            "name": "Pune"
           },
           "hiringOrganization": {
             "@type": "Organization",
-            "name": "Google",
-            "url": "https://about.google/"
+            "name": "Xperi Inc."
           },
-          "startDate": "2023-06",
-          "endDate": "2023-08"
+          "startDate": "2022-02",
+          "endDate": "2022-12"
         }
       ],
-      "workExample": [
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "IdxBeaver - IndexedDB Client",
-          "url": "https://indexbeaver.vercel.app",
-          "programmingLanguage": [
-            "Chrome Extension",
-            "IndexedDB",
-            "DevTools"
-          ]
-        },
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "Soteira - Real Time Video Inference",
-          "url": "https://github.com/adityaongit/soteira",
-          "programmingLanguage": [
-            "LLMs",
-            "OpenCV",
-            "YOLO",
-            "Python",
-            "ML"
-          ]
-        },
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "Pair Code - Developer Platform",
-          "url": "https://paircode-dev.vercel.app/",
-          "programmingLanguage": [
-            "Node.js",
-            "WebSockets",
-            "React.js"
-          ]
-        },
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "SplitWatt - Electricity Bill Splitter",
-          "url": "https://splitwatt.vercel.app/",
-          "programmingLanguage": [
-            "Next.js",
-            "Better Auth",
-            "Umami"
-          ]
-        }
-      ],
+      "workExample": [],
       "copyrightYear": 2026,
       "dateCreated": "2026",
       "dateModified": "2026",
       "copyrightHolder": {
         "@type": "Person",
-        "name": "Aditya Jindal"
+        "name": "Hari Om"
       },
       "license": "https://www.apache.org/licenses/LICENSE-2.0"
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://github.com/adityaongit/resume",
-      "name": "Aditya Jindal - Resume",
+      "@id": "https://github.com/madhav008/resume",
+      "name": "Hari Om - Resume",
       "alternateName": [
-        "Aditya Jindal - CV",
-        "Aditya Jindal - Curriculum Vitae"
+        "Hari Om - CV",
+        "Hari Om - Curriculum Vitae"
       ],
       "about": {
-        "@id": "https://github.com/adityaongit"
+        "@id": "https://github.com/madhav008"
       },
       "hasPart": [
         {
@@ -170,12 +159,22 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Software Engineer at Edra Labs -- BrowserStack"
+              "name": "Senior Software Developer at HashiCorp"
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Software Engineering Intern at Google"
+              "name": "Software Developer at Xperi Inc."
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Associate Software Developer at Xperi Inc."
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Software Developer Intern at Xperi Inc."
             }
           ]
         },
@@ -191,7 +190,7 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "BE Computer Science and Engineering - Chandigarh University"
+              "name": "B.Eng Computer Science & Engineering - Chitkara University"
             }
           ]
         },
@@ -209,22 +208,17 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Languages: TypeScript, Go, JavaScript, Python, Java"
+              "name": "Languages & Frameworks: Go, JavaScript, TypeScript, Node.js, NestJS, React"
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Technologies: Next.js, Node.js, React.js, Express.js, Flask, Celery, Typesense"
+              "name": "Streaming & Messaging: Kafka, ActiveMQ, Redis, MongoDB, FFmpeg, AWS Elemental, HLS, DASH"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Databases: MySQL, PostgreSQL, Prisma, Metabase, AdminJS"
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "name": "Infrastructure & DevOps: Docker, Kubernetes, Terraform, GCP, AWS, SigNoz, PagerDuty"
+              "name": "Infrastructure & DevOps: Docker, Packer, Vagrant, AWS S3, SBOM"
             }
           ]
         },
@@ -237,28 +231,7 @@
             "Open Source Work",
             "Side Projects"
           ],
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "IdxBeaver - IndexedDB Client"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Soteira - Real Time Video Inference"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Pair Code - Developer Platform"
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "name": "SplitWatt - Electricity Bill Splitter"
-            }
-          ]
+          "itemListElement": []
         }
       ]
     }

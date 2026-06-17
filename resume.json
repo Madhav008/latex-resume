@@ -1,161 +1,114 @@
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
-    "name": "Aditya Jindal",
-    "label": "Software Engineer",
-    "email": "work.adityajindal@gmail.com",
-    "url": "https://adysfolio.vercel.app/",
-    "summary": "Software Engineer with experience across AI products, backend systems, developer tooling, and full-stack web applications.",
+    "name": "Hari Om",
+    "label": "Senior Software Developer",
+    "email": "madhavj211@gmail.com",
+    "url": "https://github.com/madhav008",
+    "summary": "Software Developer with experience across backend systems, video delivery pipelines, DRM, and developer tooling in Go and Node.js.",
     "location": {
-      "city": "Mumbai",
-      "region": "Maharashtra",
+      "city": "Bangalore",
+      "region": "Karnataka",
       "countryCode": "IN"
     },
     "profiles": [
       {
-        "network": "LinkedIn",
-        "username": "adityaonin",
-        "url": "https://www.linkedin.com/in/adityaonin"
+        "network": "GitHub",
+        "username": "madhav008",
+        "url": "https://github.com/madhav008"
       },
       {
-        "network": "GitHub",
-        "username": "adityaongit",
-        "url": "https://github.com/adityaongit"
+        "network": "LinkedIn",
+        "username": "madhav008",
+        "url": "https://linkedin.com/in/madhav008"
       },
       {
         "network": "LeetCode",
-        "username": "adysleetcode",
-        "url": "https://leetcode.com/adysleetcode"
+        "username": "madhavj211",
+        "url": "https://leetcode.com/madhavj211"
       }
     ]
   },
   "work": [
     {
-      "name": "Edra Labs -- BrowserStack",
-      "position": "Software Engineer",
-      "startDate": "2024-08",
-      "location": "Mumbai, Maharashtra, India"
+      "name": "HashiCorp",
+      "position": "Senior Software Developer",
+      "startDate": "2025-12",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://www.hashicorp.com/"
     },
     {
-      "name": "Google",
-      "position": "Software Engineering Intern",
-      "startDate": "2023-06",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://about.google/",
-      "endDate": "2023-08"
+      "name": "Xperi Inc.",
+      "position": "Software Developer",
+      "startDate": "2024-02",
+      "location": "Pune, Maharashtra, India",
+      "endDate": "2025-12"
+    },
+    {
+      "name": "Xperi Inc.",
+      "position": "Associate Software Developer",
+      "startDate": "2023-01",
+      "location": "Pune, Maharashtra, India",
+      "endDate": "2024-01"
+    },
+    {
+      "name": "Xperi Inc.",
+      "position": "Software Developer Intern",
+      "startDate": "2022-02",
+      "location": "Pune, Maharashtra, India",
+      "endDate": "2022-12"
     }
   ],
   "education": [
     {
-      "institution": "Chandigarh University",
-      "area": "Computer Science and Engineering",
+      "institution": "Chitkara University",
+      "area": "Computer Science & Engineering",
       "studyType": "Bachelor of Engineering",
-      "score": "8.52 CGPA",
-      "startDate": "2020",
-      "endDate": "2024"
+      "score": "9.80 CGPA",
+      "startDate": "2019",
+      "endDate": "2023"
     }
   ],
   "skills": [
     {
-      "name": "Languages",
+      "name": "Languages & Frameworks",
       "keywords": [
-        "TypeScript",
         "Go",
         "JavaScript",
-        "Python",
-        "Java"
-      ]
-    },
-    {
-      "name": "Technologies",
-      "keywords": [
-        "Next.js",
+        "TypeScript",
         "Node.js",
-        "React.js",
-        "Express.js",
-        "Flask",
-        "Celery",
-        "Typesense"
+        "NestJS",
+        "React"
       ]
     },
     {
-      "name": "Databases",
+      "name": "Streaming & Messaging",
       "keywords": [
-        "MySQL",
-        "PostgreSQL",
-        "Prisma",
-        "Metabase",
-        "AdminJS"
+        "Kafka",
+        "ActiveMQ",
+        "Redis",
+        "MongoDB",
+        "FFmpeg",
+        "AWS Elemental",
+        "HLS",
+        "DASH"
       ]
     },
     {
       "name": "Infrastructure & DevOps",
       "keywords": [
         "Docker",
-        "Kubernetes",
-        "Terraform",
-        "GCP",
-        "AWS",
-        "SigNoz",
-        "PagerDuty"
+        "Packer",
+        "Vagrant",
+        "AWS S3",
+        "SBOM"
       ]
     }
   ],
-  "projects": [
-    {
-      "name": "IdxBeaver - IndexedDB Client",
-      "url": "https://indexbeaver.vercel.app",
-      "roles": [
-        "Creator"
-      ],
-      "keywords": [
-        "Chrome Extension",
-        "IndexedDB",
-        "DevTools"
-      ]
-    },
-    {
-      "name": "Soteira - Real Time Video Inference",
-      "url": "https://github.com/adityaongit/soteira",
-      "roles": [
-        "Creator"
-      ],
-      "keywords": [
-        "LLMs",
-        "OpenCV",
-        "YOLO",
-        "Python",
-        "ML"
-      ]
-    },
-    {
-      "name": "Pair Code - Developer Platform",
-      "url": "https://paircode-dev.vercel.app/",
-      "roles": [
-        "Creator"
-      ],
-      "keywords": [
-        "Node.js",
-        "WebSockets",
-        "React.js"
-      ]
-    },
-    {
-      "name": "SplitWatt - Electricity Bill Splitter",
-      "url": "https://splitwatt.vercel.app/",
-      "roles": [
-        "Creator"
-      ],
-      "keywords": [
-        "Next.js",
-        "Better Auth",
-        "Umami"
-      ]
-    }
-  ],
+  "projects": [],
   "meta": {
-    "canonical": "https://github.com/adityaongit/resume",
+    "canonical": "https://github.com/madhav008/resume",
     "version": "v1.0.0",
-    "lastModified": "2026-05-01"
+    "lastModified": "2026-06-17"
   }
 }
