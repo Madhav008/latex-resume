@@ -43,13 +43,20 @@
         "Vagrant",
         "AWS S3",
         "SBOM",
+        "Anthropic",
+        "OpenAI",
+        "Pinecone",
+        "RAG",
+        "Vercel AI SDK",
+        "Prompt & Tool Engineering",
+        "Evals (LLM-as-a-Judge)",
         "Microservices",
         "System Design"
       ],
       "hasOccupation": [
         {
           "@type": "Occupation",
-          "name": "Senior Software Developer",
+          "name": "Senior Software Engineer",
           "alternateName": [
             "Senior SWE",
             "Backend Engineer",
@@ -68,7 +75,7 @@
         },
         {
           "@type": "Occupation",
-          "name": "Software Developer",
+          "name": "Senior Software Engineer",
           "alternateName": [
             "SWE",
             "Backend Engineer",
@@ -87,7 +94,7 @@
         },
         {
           "@type": "Occupation",
-          "name": "Associate Software Developer",
+          "name": "Software Engineer",
           "alternateName": [
             "Associate SWE",
             "Backend Engineer",
@@ -106,7 +113,7 @@
         },
         {
           "@type": "Occupation",
-          "name": "Software Developer Intern",
+          "name": "Software Engineering Intern",
           "alternateName": [
             "SWE Intern",
             "Engineering Intern",
@@ -159,22 +166,22 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Senior Software Developer at HashiCorp"
+              "name": "Senior Software Engineer at HashiCorp"
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Software Developer at Xperi Inc."
+              "name": "Senior Software Engineer at Xperi Inc."
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Associate Software Developer at Xperi Inc."
+              "name": "Software Engineer at Xperi Inc."
             },
             {
               "@type": "ListItem",
               "position": 4,
-              "name": "Software Developer Intern at Xperi Inc."
+              "name": "Software Engineering Intern at Xperi Inc."
             }
           ]
         },
@@ -219,6 +226,11 @@
               "@type": "ListItem",
               "position": 3,
               "name": "Infrastructure & DevOps: Docker, Packer, Vagrant, AWS S3, SBOM"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & LLMs: Anthropic, OpenAI, Pinecone, RAG, Vercel AI SDK, Prompt & Tool Engineering, Evals (LLM-as-a-Judge)"
             }
           ]
         },

@@ -32,28 +32,28 @@
   "work": [
     {
       "name": "HashiCorp",
-      "position": "Senior Software Developer",
+      "position": "Senior Software Engineer",
       "startDate": "2025-12",
       "location": "Bangalore, Karnataka, India",
       "url": "https://www.hashicorp.com/"
     },
     {
       "name": "Xperi Inc.",
-      "position": "Software Developer",
+      "position": "Senior Software Engineer",
       "startDate": "2024-02",
       "location": "Pune, Maharashtra, India",
       "endDate": "2025-12"
     },
     {
       "name": "Xperi Inc.",
-      "position": "Associate Software Developer",
+      "position": "Software Engineer",
       "startDate": "2023-01",
       "location": "Pune, Maharashtra, India",
       "endDate": "2024-01"
     },
     {
       "name": "Xperi Inc.",
-      "position": "Software Developer Intern",
+      "position": "Software Engineering Intern",
       "startDate": "2022-02",
       "location": "Pune, Maharashtra, India",
       "endDate": "2022-12"
@@ -102,6 +102,18 @@
         "Vagrant",
         "AWS S3",
         "SBOM"
+      ]
+    },
+    {
+      "name": "AI & LLMs",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "Pinecone",
+        "RAG",
+        "Vercel AI SDK",
+        "Prompt & Tool Engineering",
+        "Evals (LLM-as-a-Judge)"
       ]
     }
   ],
