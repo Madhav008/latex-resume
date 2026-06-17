@@ -38,12 +38,16 @@ jobs:
           sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/download/v4.45.1/yq_linux_amd64
           sudo chmod +x /usr/local/bin/yq
 
+      - name: Set lowercase owner
+        id: owner
+        run: echo "lower=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> $GITHUB_OUTPUT
+
       - name: Build and Push Docker image
         uses: docker/build-push-action@v5
         with:
           context: .docker
           push: ${{ github.ref == 'refs/heads/main' }}
-          tags: ghcr.io/${{ github.repository_owner }}/latex-builder:latest
+          tags: ghcr.io/${{ steps.owner.outputs.lower }}/latex-builder:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
@@ -57,7 +61,7 @@ jobs:
       - name: Build Resume
         run: |
           docker run --rm -v "${{ github.workspace }}:/data" \
-            ghcr.io/${{ github.repository_owner }}/latex-builder \
+            ghcr.io/${{ steps.owner.outputs.lower }}/latex-builder \
             -jobname="Hari_Om_SWE_Resume_4YOE" main.tex
 
       - name: Generate changelog
