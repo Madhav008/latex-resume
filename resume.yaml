@@ -1,7 +1,7 @@
 achievements: []
 basics:
   email: madhavj211@gmail.com
-  label: Senior Software Developer
+  label: Senior Software Engineer
   location:
     city: Bangalore
     country_code: IN
@@ -27,8 +27,8 @@ basics:
       url: https://leetcode.com/madhavj211
       username: madhavj211
   summary:
-    Software Developer with experience across backend systems, video delivery
-    pipelines, DRM, and developer tooling in Go and Node.js.
+    Senior Software Engineer with experience across backend systems, video delivery
+    pipelines, DRM, developer tooling, and AI/LLM products in Go and Node.js.
   website: https://github.com/madhav008
 education:
   - area: Computer Science & Engineering
@@ -157,8 +157,8 @@ pdf:
   creator: pdflatex + XCharter
   keywords:
     - Hari Om
-    - Senior Software Developer
-    - Software Developer
+    - Senior Software Engineer
+    - Software Engineer
     - Backend Engineer
     - Go
     - Golang
@@ -171,7 +171,6 @@ pdf:
     - ActiveMQ
     - Microservices
     - Docker
-    - DevOps
     - Packer
     - Vagrant
     - SBOM
@@ -182,8 +181,15 @@ pdf:
     - AWS Elemental
     - HLS
     - DASH
-    - Concurrency
-    - System Design
+    - AI
+    - LLMs
+    - RAG
+    - Anthropic
+    - OpenAI
+    - Pinecone
+    - Vercel AI SDK
+    - Prompt Engineering
+    - LLM Evals
     - Bangalore
     - Pune
     - India
@@ -194,12 +200,15 @@ pdf:
   lang: en-US
   producer: Hari Om
   pubtype: other
-  subject: Software Developer Resume - Go, Node.js, Backend, Microservices, Video Delivery
+  subject: Software Engineer Resume - Go, Node.js, AI, LLMs, Backend, Microservices, Video Delivery
 projects: []
 schema:
   additional_knows_about:
     - Microservices
     - System Design
+    - AI
+    - LLMs
+    - RAG
   person_id: https://github.com/madhav008
   resume_id: https://github.com/madhav008/resume
 skills:
