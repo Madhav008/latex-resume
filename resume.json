@@ -2,10 +2,10 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Hari Om",
-    "label": "Senior Software Developer",
+    "label": "Senior Software Engineer",
     "email": "madhavj211@gmail.com",
     "url": "https://github.com/madhav008",
-    "summary": "Software Developer with experience across backend systems, video delivery pipelines, DRM, and developer tooling in Go and Node.js.",
+    "summary": "Software Engineer with experience across backend systems, video delivery pipelines, DRM, developer tooling, and AI/LLM products in Go and Node.js.",
     "location": {
       "city": "Bangalore",
       "region": "Karnataka",

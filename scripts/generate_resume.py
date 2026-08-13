@@ -2,12 +2,13 @@
 
 import json
 import re
-import shutil
 import subprocess
 import sys
 from collections import OrderedDict
 from datetime import date
 from pathlib import Path
+
+import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,16 +18,8 @@ GENERATED_DIR = ROOT / "generated"
 
 
 def load_resume_data() -> dict:
-    if shutil.which("yq") is None:
-        raise RuntimeError("yq is required to parse resume.yaml. Install yq and rerun make generate.")
-
-    result = subprocess.run(
-        ["yq", "-o=json", str(SOURCE)],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    return json.loads(result.stdout)
+    with SOURCE.open("r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
 
 
 def run_git(args: list[str]) -> str | None:

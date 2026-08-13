@@ -5,7 +5,7 @@
       "@type": "Person",
       "@id": "https://github.com/madhav008",
       "name": "Hari Om",
-      "jobTitle": "Senior Software Developer",
+      "jobTitle": "Senior Software Engineer",
       "email": "madhavj211@gmail.com",
       "url": "https://github.com/madhav008",
       "sameAs": [
@@ -51,7 +51,9 @@
         "Prompt & Tool Engineering",
         "Evals (LLM-as-a-Judge)",
         "Microservices",
-        "System Design"
+        "System Design",
+        "AI",
+        "LLMs"
       ],
       "hasOccupation": [
         {
